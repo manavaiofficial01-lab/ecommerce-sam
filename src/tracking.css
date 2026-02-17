@@ -1,0 +1,289 @@
+.tracking-page-wrapper {
+    background-color: #f8fafc;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    padding: 40px 20px;
+}
+
+.tracking-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.tracking-header {
+    margin-bottom: 40px;
+}
+
+.order-card {
+    background: white;
+    border-radius: 24px;
+    padding: 32px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f1f5f9;
+    transition: transform 0.2s;
+}
+
+.order-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.order-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #f1f5f9;
+    margin-bottom: 24px;
+}
+
+.order-id-badge {
+    background: #f1f5f9;
+    color: #475569;
+    padding: 6px 14px;
+    border-radius: 10px;
+    font-family: monospace;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.order-status-badge {
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-pending {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.status-shipped {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.status-delivered {
+    background: #f0fdf4;
+    color: #15803d;
+}
+
+.status-cancelled {
+    background: #fef2f2;
+    color: #991b1b;
+}
+
+.status-timeline {
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 0;
+    position: relative;
+    padding: 0 20px;
+}
+
+.status-timeline::before {
+    content: '';
+    position: absolute;
+    top: 15px;
+    left: 40px;
+    right: 40px;
+    height: 3px;
+    background: #e2e8f0;
+    z-index: 1;
+}
+
+.status-step {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.step-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: white;
+    border: 3px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+}
+
+.status-step.active .step-circle {
+    border-color: #be123c;
+    background: #be123c;
+    color: white;
+}
+
+.status-step.completed .step-circle {
+    border-color: #16a34a;
+    background: #16a34a;
+    color: white;
+}
+
+.step-label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #94a3b8;
+}
+
+.status-step.active .step-label {
+    color: #be123c;
+}
+
+.status-step.completed .step-label {
+    color: #16a34a;
+}
+
+.order-items-scroll {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    margin-top: 24px;
+}
+
+.mini-item {
+    min-width: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mini-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+.mini-name {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #475569;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.order-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid #f1f5f9;
+}
+
+.total-pill {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #1e293b;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 100px 40px;
+    background: white;
+    border-radius: 32px;
+    border: 1px dashed #e2e8f0;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tracking-page-wrapper {
+        padding: 20px 10px;
+    }
+
+    .order-card {
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    .order-meta {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .status-timeline {
+        padding: 0;
+        margin: 30px 0;
+    }
+
+    .status-timeline::before {
+        left: 20px;
+        right: 20px;
+    }
+
+    .step-label {
+        font-size: 0.75rem;
+    }
+
+    .total-pill {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .tracking-header {
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 20px;
+    }
+
+    .status-timeline {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        padding-left: 10px;
+    }
+
+    .status-timeline::before {
+        width: 3px;
+        height: 100%;
+        top: 0;
+        left: 25px;
+        bottom: 0;
+    }
+
+    .status-step {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .order-footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .mini-img {
+        width: 60px;
+        height: 60px;
+    }
+}

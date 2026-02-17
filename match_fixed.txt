@@ -1,0 +1,424 @@
+﻿
+</script><link 
+rel="canonical" href="https:
+//stitch.withgoogle.com/prev
+iew/12719140100848016447"><m
+eta name="viewport" content=
+"width=device-width, 
+initial-scale=1"><meta name=
+"mobile-web-app-capable" 
+content="yes"><meta name="ap
+ple-mobile-web-app-capable" 
+content="yes"><meta 
+name="application-name" 
+content="Stitch"><meta name=
+"apple-mobile-web-app-title"
+ content="Stitch"><meta name
+="apple-mobile-web-app-statu
+s-bar-style" 
+content="black"><meta name="
+msapplication-tap-highlight"
+ content="no"><link 
+rel="stylesheet" href="https
+://fonts.googleapis.com/css2
+?family=Google+Sans+Text:wgh
+t@400;500;700" nonce="gtcu-d
+ET-TQctgRBj6499w"><link 
+rel="preconnect" href="//app
+-companion-430619.appspot.co
+m"><link rel="manifest" cros
+sorigin="use-credentials" hr
+ef="_/Nemo/manifest.json"><l
+ink rel="home" 
+href="/?lfhs=2"><link rel="m
+sapplication-starturl" 
+href="/?lfhs=2"><link 
+rel="icon" href="//www.gstat
+ic.com/labs-code/favicon-16x
+16.png" sizes="16x16"><link 
+rel="apple-touch-icon-precom
+posed" href="//www.gstatic.c
+om/labs-code/favicon-16x16.p
+ng" sizes="16x16"><link rel=
+"msapplication-square16x16lo
+go" href="//www.gstatic.com/
+labs-code/favicon-16x16.png"
+ sizes="16x16"><link 
+rel="icon" href="//www.gstat
+ic.com/labs-code/favicon-32x
+32.png" sizes="32x32"><link 
+rel="apple-touch-icon-precom
+posed" href="//www.gstatic.c
+om/labs-code/favicon-32x32.p
+ng" sizes="32x32"><link rel=
+"msapplication-square32x32lo
+go" href="//www.gstatic.com/
+labs-code/favicon-32x32.png"
+ sizes="32x32"><link 
+rel="icon" href="//www.gstat
+ic.com/labs-code/favicon-48x
+48.png" sizes="48x48"><link 
+rel="apple-touch-icon-precom
+posed" href="//www.gstatic.c
+om/labs-code/favicon-48x48.p
+ng" sizes="48x48"><link rel=
+"msapplication-square48x48lo
+go" href="//www.gstatic.com/
+labs-code/favicon-48x48.png"
+ sizes="48x48"><link 
+rel="icon" href="//www.gstat
+ic.com/labs-code/favicon-192
+x192.png" 
+sizes="192x192"><link rel="a
+pple-touch-icon-precomposed"
+ href="//www.gstatic.com/lab
+s-code/favicon-192x192.png" 
+sizes="192x192"><link rel="m
+sapplication-square192x192lo
+go" href="//www.gstatic.com/
+labs-code/favicon-192x192.pn
+g" sizes="192x192"><link 
+rel="icon" href="//www.gstat
+ic.com/labs-code/favicon-512
+x512.png" 
+sizes="512x512"><link rel="a
+pple-touch-icon-precomposed"
+ href="//www.gstatic.com/lab
+s-code/favicon-512x512.png" 
+sizes="512x512"><link rel="m
+sapplication-square512x512lo
+go" href="//www.gstatic.com/
+labs-code/favicon-512x512.pn
+g" sizes="512x512"><link 
+rel="preload" href="https://
+www.gstatic.com/_/mss/boq-pi
+tchfork/_/js/k=boq-pitchfork
+.Nemo.en_US.kcmfQ_h2-rQ.2018
+.O/d=1/excm=_b/ed=1/dg=0/wt=
+2/ujg=1/rs=AFTLRierXrCRrd2YS
+eQTXO67RRYRUpTKkQ/ee=Pjplud:
+PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e
+7Hzgb;YIZmRd:A1yn5d;cEt90b:w
+s9Tlc;dowIGb:ebZ3mb/dti=1/m=
+_b" as="script" nonce="T0V0d
+AvIleLEuvFSprkWCg"><link 
+rel="preload" href="https://
+www.gstatic.com/_/mss/boq-pi
+tchfork/_/js/k=boq-pitchfork
+.Nemo.en_US.kcmfQ_h2-rQ.2018
+.O/ck=boq-pitchfork.Nemo.Qex
+b3BovKsc.L.W.O/d=1/exm=_b/ex
+cm=_b/ed=1/wt=2/ujg=1/rs=AFT
+LRidbSthdKsZJoBJ9sZbg0q_2sBn
+VSQ/ee=Pjplud:PoEs9b;QGR0gd:
+Mlhmy;ScI3Yc:e7Hzgb;YIZmRd:A
+1yn5d;cEt90b:ws9Tlc;dowIGb:e
+bZ3mb/dti=1/m=oxe1Cc" 
+as="script" nonce="T0V0dAvIl
+eLEuvFSprkWCg"><script 
+data-id="_gd" nonce="T0V0dAv
+IleLEuvFSprkWCg">window.WIZ_
+global_data = {"ANdtfc":"htt
+ps://accounts.google.com/Sig
+nOutOptions?continue\u003dht
+tps://stitch.withgoogle.com/
+preview/12719140100848016447
+?node-id%3D54fbc35e4c254cb7b
+dcc6c5e2e2e7256%26raw%3D1","
+AeXYXb":"https://accounts.go
+ogle.com/ServiceLogin?hl\u00
+3den-US\u0026continue\u003dh
+ttps://stitch.withgoogle.com
+/preview/1271914010084801644
+7?node-id%3D54fbc35e4c254cb7
+bdcc6c5e2e2e7256%26raw%3D1",
+"AfY8Hf":true,"DpimGf":false
+,"EP1ykd":["/_/*","/accounts
+/*"],"FdrFJe":"1003186471959
+424487","HiPsbb":1,"I5EGtf":
+true,"Im6cmf":"/_/Nemo","LoQ
+v7e":false,"MT7f9b":[],"MUE6
+Ne":"Nemo","QrtxK":"","Rompu
+":false,"S06Grb":"","S6lZl":
+89354086,"TSDtV":"%.@.[[null
+,[[45733898,null,false,null,
+null,null,\"Al13qf\"],[45727
+938,null,true,null,null,null
+,\"DTgGrb\"],[45759959,null,
+false,null,null,null,\"znyHu
+c\"],[45727937,null,true,nul
+l,null,null,\"yWrqEe\"],[457
+53509,null,true,null,null,nu
+ll,\"koS7oe\"],[45756006,nul
+l,false,null,null,null,\"zRZ
+0hb\"],[45738929,null,false,
+null,null,null,\"UZ6Fl\"],[4
+5741062,null,true,null,null,
+null,\"TaCxKd\"],[45737125,n
+ull,true,null,null,null,\"IQ
+5mSb\"],[45743223,null,true,
+null,null,null,\"m6GqHf\"],[
+45737106,null,true,null,null
+,null,\"eqjCrb\"],[45759893,
+null,false,null,null,null,\"
+Xb7nIb\"],[45732756,null,fal
+se,null,null,null,\"xlLJN\"]
+,[45729720,null,true,null,nu
+ll,null,\"vXM21c\"],[4573924
+1,null,false,null,null,null,
+\"I9doIc\"],[45749206,null,f
+alse,null,null,null,\"qsKaef
+\"],[45753945,null,false,nul
+l,null,null,\"o3QAKf\"],[457
+41063,null,false,null,null,n
+ull,\"jyE9ef\"],[45739242,nu
+ll,true,null,null,null,\"GQZ
+Gae\"],[45755994,null,false,
+null,null,null,\"FORbNc\"],[
+45759970,null,false,null,nul
+l,null,\"H8GJuc\"],[45733833
+,null,null,null,\"\",null,\"
+vMWIlb\"],[45720148,null,tru
+e,null,null,null,\"YmK1Xd\"]
+,[45745919,null,false,null,n
+ull,null,\"ylt5z\"],[4575359
+4,null,false,null,null,null,
+\"ld2dob\"],[45748699,null,t
+rue,null,null,null,\"AQHZmf\
+"],[45759159,null,false,null
+,null,null,\"xOnUfd\"],[4574
+3449,null,true,null,null,nul
+l,\"AQSk4b\"],[45722478,null
+,null,null,\"pro\",null,\"xE
+07Wb\"],[45694644,null,true,
+null,null,null,\"vFuQpe\"],[
+45756624,null,false,null,nul
+l,null,\"vKUEB\"],[45743884,
+null,false,null,null,null,\"
+YMnHbf\"],[45740274,null,tru
+e,null,null,null,\"lG3nqe\"]
+,[45753834,null,false,null,n
+ull,null,\"LbbRj\"],[4574169
+9,null,true,null,null,null,\
+"DXbYob\"],[45741091,null,tr
+ue,null,null,null,\"CV9Zlc\"
+],[45732208,null,true,null,n
+ull,null,\"sJc3ge\"],[457242
+14,null,true,null,null,null,
+\"h0cke\"],[45739239,null,tr
+ue,null,null,null,\"sg96Kb\"
+],[45743450,null,true,null,n
+ull,null,\"Ny9AL\"],[4575971
+5,null,true,null,null,null,\
+"yMAAne\"],[45733546,null,tr
+ue,null,null,null,\"CpWUbe\"
+],[45741319,null,false,null,
+null,null,\"wETSsb\"],[45750
+269,null,true,null,null,null
+,\"RP6JNb\"],[45720191,null,
+true,null,null,null,\"irL5fc
+\"],[45743448,null,false,nul
+l,null,null,\"vwQWDc\"],[457
+22869,null,false,null,null,n
+ull,\"MItzbb\"],[45739238,nu
+ll,true,null,null,null,\"y1r
+Cw\"],[45758995,null,true,nu
+ll,null,null,\"KSgl8c\"],[45
+753595,null,false,null,null,
+null,\"wnO21\"],[45719558,nu
+ll,true,null,null,null,\"bqd
+wue\"],[45746220,null,true,n
+ull,null,null,\"iW3Uxc\"],[4
+5739240,null,false,null,null
+,null,\"U4JZdf\"],[45734058,
+null,true,null,null,null,\"J
+BskOd\"],[45705432,null,true
+,null,null,null,\"PL3Amf\"],
+[45739237,null,true,null,nul
+l,null,\"Cjtg4\"],[45728512,
+null,true,null,null,null,\"E
+evKgd\"],[45731066,null,true
+,null,null,null,\"On8cZb\"],
+[45734967,null,true,null,nul
+l,null,\"gEBC1e\"],[45760513
+,null,false,null,null,null,\
+"vERFFd\"],[45738333,null,fa
+lse,null,null,null,\"lRlUP\"
+],[45751860,null,true,null,n
+ull,null,\"HpOL6c\"],[457201
+92,null,true,null,null,null,
+\"PCA8td\"],[45722792,null,t
+rue,null,null,null,\"SlKPnd\
+"],[45756898,null,true,null,
+null,null,\"ap2pod\"],[45759
+172,null,true,null,null,null
+,\"TJDysb\"],[45746186,null,
+true,null,null,null,\"xzhpcb
+\"],[45725597,null,false,nul
+l,null,null,\"NnxIHc\"],[457
+35752,null,false,null,null,n
+ull,\"qtEtvc\"],[45741061,nu
+ll,false,null,null,null,\"jc
+zEpe\"],[45747657,null,false
+,null,null,null,\"o1M7Ye\"],
+[45759960,null,true,null,nul
+l,null,\"rNGcGc\"],[45759173
+,null,true,null,null,null,\"
+eIe17d\"],[45737043,null,tru
+e,null,null,null,\"vn93Zb\"]
+,[45760528,null,false,null,n
+ull,null,\"XoVPM\"],[4575338
+4,null,false,null,null,null,
+\"Cf9ybc\"],[45758996,null,f
+alse,null,null,null,\"iiOqEd
+\"]],\"CAMSFR0U8eCyNRa4lAgGq
+HwGiNMGBvY4Bg\\u003d\\u003d\
+"]]]","UUFaWc":"%.@.null,100
+0,2]","Vvafkd":false,"WqTxgc
+":"https://accounts.google.c
+om/AccountChooser?continue\u
+003dhttps://stitch.withgoogl
+e.com/preview/12719140100848
+016447?node-id%3D54fbc35e4c2
+54cb7bdcc6c5e2e2e7256%26raw%
+3D1\u0026hl\u003den-US","b5W
+2zf":"default_Nemo","cfb2h":
+"boq_pitchfork-nemo-ui_20260
+215.11_p0","eptZe":"/_/Nemo/
+","fPDxwd":[105739272],"gGcL
+oe":false,"hsFLT":"%.@.null,
+1000,2]","iCzhFc":false,"mL6
+Y7b":true,"mXaIFf":true,"nQy
+AE":{},"p9hQne":"https://www
+.gstatic.com/_/boq-pitchfork
+/_/r/","qwAQke":"Nemo","rtQC
+xc":-330,"sLXzRb":"en-US","u
+4g7r":"%.@.null,1,2]","vJQk6
+":false,"xnI9P":true,"xwAfE"
+:true,"y2FhP":"prod","yFnxrf
+":1957,"zChJod":"%.@.]"};</s
+cript><script nonce="T0V0dAv
+IleLEuvFSprkWCg">window["_F_
+toggles_default_Nemo"] = 
+[0x180000, 
+];</script><script nonce="T0
+V0dAvIleLEuvFSprkWCg"></scri
+pt><script nonce="T0V0dAvIle
+LEuvFSprkWCg">var 
+_F_cssRowKey = 'boq-pitchfor
+k.Nemo.Qexb3BovKsc.L.W.O';va
+r _F_combinedSignature = 'AF
+TLRidbSthdKsZJoBJ9sZbg0q_2sB
+nVSQ';function 
+_DumpException(e) {throw 
+e;}</script><style data-href
+="https://www.gstatic.com/_/
+mss/boq-pitchfork/_/ss/k=boq
+-pitchfork.Nemo.Qexb3BovKsc.
+L.W.O/am=AAAY/d=1/ed=1/rs=AF
+TLRifu7W8D-LsaSj-n-sfg_5NI4v
+i2YQ/m=_b" nonce="gtcu-dET-T
+QctgRBj6499w">html{-webkit-f
+ont-smoothing:antialiased;ba
+ckground:#191a1f;font-size:1
+3px;overscroll-behavior:none
+}:root{--ogb-height:48px;--o
+gb-z-index:100}body{box-sizi
+ng:border-box;color:#fff;fon
+t-family:"Google Sans";heigh
+t:100svh;height:100vh;height
+:100dvh;line-height:1.35;mar
+gin:0;overscroll-behavior:no
+ne}sentinel{}</style><style 
+data-font-stylesheet nonce="
+gtcu-dET-TQctgRBj6499w">@fon
+t-face{font-family:'Google 
+Material Icons';font-style:n
+ormal;font-weight:400;src:ur
+l(https://fonts.gstatic.com/
+s/googlematerialicons/v144/G
+w6kwdfw6UnXLJCcmafZyFRXb3BL9
+rvi0QZG3g.otf)format('openty
+pe');}.google-material-icons
+{font-family:'Google 
+Material Icons';font-weight:
+normal;font-style:normal;fon
+t-size:24px;line-height:1;le
+tter-spacing:normal;text-tra
+nsform:none;display:inline-b
+lock;white-space:nowrap;word
+-wrap:normal;direction:ltr;}
+@font-face{font-family:'Goog
+le Sans';font-style:normal;f
+ont-weight:400;src:url(https
+://fonts.gstatic.com/s/googl
+esans/v58/4Ua_rENHsxJlGDuGo1
+OIlJfC6l_24rlCK1Yo_Iqcsih3SA
+yH6cAwhX9RFD48TE63OOYKtrwEIJ
+llpyw.ttf)format('truetype')
+;}</style><title>Stitch - 
+Design with AI</title><meta 
+property="og:title" 
+content="Stitch - Design 
+with AI"><meta 
+name="twitter:title" 
+content="Stitch - Design 
+with AI"><meta 
+name="description" 
+content="Stitch generates 
+UIs for mobile and web 
+applications, making design 
+ideation fast and 
+easy."><meta 
+property="og:description" 
+content="Stitch generates 
+UIs for mobile and web 
+applications, making design 
+ideation fast and 
+easy."><meta 
+name="twitter:description" 
+content="Stitch generates 
+UIs for mobile and web 
+applications, making design 
+ideation fast and 
+easy."><meta 
+name="keywords" 
+content="stitch, AI, 
+design, generate, mobile, 
+web"><meta 
+property="og:type" 
+content="website"><meta 
+property="og:url" content="h
+ttps://stitch.withgoogle.com
+"><meta 
+property="og:site_name" 
+content="Stitch"><meta 
+property="og:image" content=
+"https://app-companion-43061
+9.appspot.com/static/og.png"
+><meta 
+property="og:image:alt" 
+content="Stitch wordmark, 
+Stitch (Beta), on black 
+background with particle 
+wave"><meta 
+name="twitter:card" content=
+"summary_large_image"><meta 
+name="twitter:site" content=
+"@stitchbygoogle"><meta 
+name="twitter:creator" conte
+nt="@stitchbygoogle"><meta 
+name="twitter:url" content="
+https://stitch.withgoogle.co
+m"><meta 
+name="twitter:image" content
+="https://app-companion-4306
+19.appspot.com/static/og.png
+"><meta 
+name="twitter:image:alt" 
+content="Stitch wordmark, 
+Stitch (Beta), on black 
+background with particle 
+wave">
+
+
